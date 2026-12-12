@@ -20,6 +20,12 @@
       "32": "icons/icon32.png"
     }
   },
+  "commands": {
+    "toggle-cursor": {
+      "suggested_key": { "default": "Alt+Shift+C" },
+      "description": "Turn Web Cursor on or off"
+    }
+  },
   "content_scripts": [
     {
       "matches": ["<all_urls>"],

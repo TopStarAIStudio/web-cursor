@@ -27,6 +27,7 @@ Pick a cute cursor, choose a sparkle effect, and the whole web feels brand new.
 | 💥 **4 click effects** | Sparkle, 3D Starburst, Sakura petals and floating Hearts |
 | 🌠 **Sparkle trail** | Glitter follows your mouse as you move |
 | 📏 **3 sizes** | Small, Medium or Large: you choose how big the cursor is |
+| ⌨️ **Quick toggle** | Press **Alt+Shift+C** to turn the cursor on or off anywhere (you can change the key at `chrome://extensions/shortcuts`) |
 | ⚡ **Instant apply** | Changes show on every open tab without a refresh |
 | 🔒 **Private** | No accounts, no tracking, no network requests. Your settings stay in your browser |
 

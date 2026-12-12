@@ -18,6 +18,13 @@ async function injectIntoOpenTabs() {
 chrome.runtime.onInstalled.addListener(injectIntoOpenTabs);
 // When the user grants site access later, apply to every open tab right away.
 chrome.permissions.onAdded.addListener(injectIntoOpenTabs);
+// Keyboard shortcut (Alt+Shift+C by default) turns the cursor on or off everywhere.
+chrome.commands.onCommand.addListener(async (command) => {
+  if (command !== "toggle-cursor") return;
+  const { enabled } = await chrome.storage.sync.get({ enabled: true });
+  await chrome.storage.sync.set({ enabled: !enabled });
+});
+
 chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
   if (msg === "inject-all") {
     injectIntoOpenTabs().then(() => reply(true));
