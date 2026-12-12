@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Web Cursor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bg-orb a"></div>
+  <div class="bg-orb b"></div>
+
+  <header>
+    <div class="logo"><img src="icons/icon48.png" alt=""></div>
+    <div class="title">
+      <h1>Web Cursor</h1>
+      <p>Anime sparkle cursors</p>
+    </div>
+    <label class="switch" title="Enable on all pages">
+      <input type="checkbox" id="enabled">
+      <span></span>
+    </label>
+  </header>
+
+  <div class="status" id="status" hidden>
+    <p id="status-text"></p>
+    <button id="status-btn" hidden></button>
+  </div>
+
+  <main id="main">
+    <section>
+      <h2>Cursor <span id="cursor-name"></span></h2>
+      <div class="grid" id="cursors"></div>
+    </section>
+
+    <section>
+      <h2>Click effect</h2>
+      <div class="chips" id="effects"></div>
+    </section>
+
+    <div class="row">
+      <div>
+        <strong>Cursor size</strong>
+        <small>Bigger shows more detail</small>
+      </div>
+      <div class="seg" id="sizes"></div>
+    </div>
+
+    <div class="row">
+      <div>
+        <strong>Sparkle trail</strong>
+        <small>Glitter follows your mouse</small>
+      </div>
+      <label class="switch sm">
+        <input type="checkbox" id="trail">
+        <span></span>
+      </label>
+    </div>
+
+    <div class="pad" id="pad">
+      <span>Click here to try ✦</span>
+    </div>
+  </main>
+
+  <footer>Changes apply instantly on every tab</footer>
+
+  <script src="cursors.js"></script>
+  <script src="effects.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
