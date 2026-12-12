@@ -47,9 +47,12 @@
     getFx().burst(e.clientX, e.clientY, settings.effect, webCursorTheme(settings.cursor).palette);
   }
 
+  // Respect the OS "reduce motion" setting: keep click effects, skip the constant trail.
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
   function onPointerMove(e) {
     if (!alive()) return detach();
-    if (!settings.enabled || !settings.trail || e.pointerType === "touch") return;
+    if (!settings.enabled || !settings.trail || e.pointerType === "touch" || reducedMotion.matches) return;
     getFx().trail(e.clientX, e.clientY, webCursorTheme(settings.cursor).palette);
   }
 
